@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Самые телефонные телефоны</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+  <!-- Навигационная панель -->
+  <header>
+    <nav class="flex flex-wrap items-center justify-between bg-gray-100 border-b border-gray-300 px-4 py-3">
+      <!-- Название сайта -->
+      <a class="text-xl font-semibold text-gray-800 hover:text-gray-600" href="index.html">
+        Самые телефонные телефоны
+      </a>
+
+      <!-- чекбокс для работы гамбургера -->
+      <input type="checkbox" id="menu-toggle" class="hidden peer">
+
+      <!-- Кнопка гамбургера -->
+      <label for="menu-toggle" class="md:hidden block cursor-pointer p-2 text-gray-600 hover:text-gray-900 border border-gray-300 rounded">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </label>
+
+      <!-- Ссылки меню  -->
+      <div class="hidden peer-checked:block md:flex md:items-center w-full md:w-auto mt-4 md:mt-0">
+        <ul class="flex flex-col space-y-2 md:flex-row md:space-x-6 md:space-y-0">
+          <li>
+            <a class="block py-1 md:px-3 text-green-700 font-bold md:border-x-2 md:border-double md:border-gray-400" href="index.html">Главная</a>
+          </li>
+          <li>
+            <a class="block py-1 text-gray-700" href="table.html">Таблица</a>
+          </li>
+          <li>
+            <a class="block py-1 text-gray-700" href="redmi9a.html">Redmi 9A</a>
+          </li>
+          <li>
+            <a class="block py-1 text-gray-700" href="#footer">Контакты</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Основной контент -->
+  <main class="max-w-7xl w-full mx-auto px-4 my-6 space-y-8 flex-grow">
+
+    <!-- Галерея -->
+    <div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-2">
+      <div class="h-48 md:h-40 overflow-hidden border border-gray-200 bg-white p-1">
+        <img class="w-full h-full object-cover" src="images/wide-nothing.webp" alt="Nothing Phone (4a) Pro">
+      </div>
+      <div class="h-48 md:h-auto md:col-span-2 md:row-span-2 overflow-hidden border border-gray-200 bg-white p-1">
+        <img class="w-full h-full object-cover" src="images/wide-xiaomi.jpg" alt="Xiaomi 15T Pro">
+      </div>
+      <div class="h-48 md:h-40 overflow-hidden border border-gray-200 bg-white p-1">
+        <img class="w-full h-full object-cover" src="images/wide-reno15.jpg" alt="Oppo Reno 15">
+      </div>
+      <div class="h-48 md:h-40 overflow-hidden border border-gray-200 bg-white p-1">
+        <img class="w-full h-full object-cover" src="images/wide-redmi.jpg" alt="Redmi 9A">
+      </div>
+      <div class="h-48 md:h-40 overflow-hidden border border-gray-200 bg-white p-1">
+        <img class="w-full h-full object-cover" src="images/wide-oneplus.jpg" alt="OnePlus 15">
+      </div>
+    </div>
+
+    <!-- Круги -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center bg-white p-6 border border-gray-200">
+      <div class="flex flex-col items-center space-y-2">
+        <img class="w-24 h-24 rounded-full object-cover border border-gray-300" src="images/logo-redmi.webp" alt="Redmi 9A">
+        <h3 class="text-lg font-semibold text-gray-900">Redmi 9A</h3>
+        <p class="text-sm text-gray-600">Король бюджета</p>
+        <a class="text-blue-600 text-sm font-medium" href="redmi9a.html">Подробнее»</a>
+      </div>
+
+      <div class="flex flex-col items-center space-y-2">
+        <img class="w-24 h-24 rounded-full object-cover border border-gray-300" src="images/logo-oneplus.avif" alt="OnePlus 15">
+        <h3 class="text-lg font-semibold text-gray-900">OnePlus 15</h3>
+        <p class="text-sm text-gray-600">Быстрый флагман</p>
+        <a class="text-blue-600 text-sm font-medium" href="#">Подробнее»</a>
+      </div>
+
+      <div class="flex flex-col items-center space-y-2">
+        <img class="w-24 h-24 rounded-full object-cover border border-gray-300" src="images/logo-xiaomi.webp" alt="Xiaomi 15T">
+        <h3 class="text-lg font-semibold text-gray-900">Xiaomi 15T</h3>
+        <p class="text-sm text-gray-600">Почти флагман</p>
+        <a class="text-blue-600 text-sm font-medium" href="#">Подробнее»</a>
+      </div>
+
+      <div class="flex flex-col items-center space-y-2">
+        <img class="w-24 h-24 rounded-full object-cover border border-gray-300" src="images/logo-oppo.png" alt="Oppo Reno 15">
+        <h3 class="text-lg font-semibold text-gray-900">Oppo Reno 15</h3>
+        <p class="text-sm text-gray-600">Ставка на дизайн</p>
+        <a class="text-blue-600 text-sm font-medium" href="#">Подробнее»</a>
+      </div>
+    </div>
+
+    <!-- Статья 1 -->
+    <div class="p-6 bg-white border border-gray-200 grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
+      <div class="md:col-span-3 space-y-3">
+        <h3 class="text-2xl font-medium text-gray-900 text-center md:text-right">Как выбрать смартфон</h3>
+        <p class="text-gray-600 leading-relaxed">
+          Начните с бюджета и задач: для мессенджеров и навигации хватит простой модели, для игр понадобятся мощный процессор и быстрый экран. Обратите внимание на объём памяти, ёмкость аккумулятора и качество камер.
+        </p>
+        <p class="md:text-right">
+          <a class="text-blue-600 hover:underline font-medium" href="table.html">Подробнее»</a>
+        </p>
+      </div>
+      <div class="md:col-span-1 h-48 overflow-hidden">
+        <img class="w-full h-full object-cover" src="images/ultrawide-nothing.webp" alt="Nothing Phone (4a) Pro">
+      </div>
+    </div>
+
+    <!-- Статья 2 (аналог .a2: заголовок сверху по центру, текст - фото - текст) -->
+    <article class="p-6 bg-white border border-gray-200 grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
+      <h3 class="md:col-span-4 text-2xl font-medium text-gray-900 text-center">Флагман или середнячок?</h3>
+      <div class="md:col-span-1">
+        <p class="text-gray-600 leading-relaxed">
+          Флагманы радуют скоростью и камерами, но стоят дорого. Модели среднего класса дешевле и без запинок решают повседневные задачи.
+        </p>
+      </div>
+      <div class="md:col-span-2 h-48 overflow-hidden">
+        <img class="w-full h-full object-cover" src="images/ultrawide-oneplus.png" alt="OnePlus 15">
+      </div>
+      <div class="md:col-span-1 space-y-3">
+        <p class="text-gray-600 leading-relaxed">
+          Сравните характеристики в нашей таблице: процессор, память, экран и батарею. Так проще выбрать то, что подходит именно вам.
+        </p>
+        <p>
+          <a class="text-blue-600 hover:underline font-medium" href="table.html">Подробнее»</a>
+        </p>
+      </div>
+    </article>
+
+    <!-- Статья 3 (аналог .a3: фото слева, текст справа) -->
+    <article class="p-6 bg-white border border-gray-200 grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
+      <div class="md:col-span-1 h-48 overflow-hidden order-last md:order-first">
+        <img class="w-full h-full object-cover" src="images/wide-reno15.jpg" alt="Oppo Reno 15">
+      </div>
+      <div class="md:col-span-3 space-y-3">
+        <h3 class="text-2xl font-medium text-center md:text-left text-gray-900" >Камера или батарея?</h3>
+        <p class="text-gray-600 leading-relaxed">
+          Для съёмки важны датчик и стабилизация, а не количество мегапикселей. Если телефон нужен на весь день, смотрите на ёмкость аккумулятора и скорость зарядки.
+        </p>
+        <p>
+          <a class="text-blue-600 hover:underline font-medium" href="table.html">Подробнее»</a>
+        </p>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Подвал -->
+  <footer id="footer" class="bg-gray-100 border-t border-gray-300 py-4 text-center text-sm text-gray-600">
+    <p>2026 г. | Группа Б9124-09.03.04(3) | Карманов А. Р.</p>
+  </footer>
+
+</body>
+</html>
