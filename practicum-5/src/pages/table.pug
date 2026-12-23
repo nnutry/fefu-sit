@@ -1,0 +1,94 @@
+extends template
+
+block append variables
+  - title = 'Таблица смартфонов'
+
+block nav
+  nav.menu
+    +createMenu(dictMenu, 'Таблица')
+
+block content
+  div.controls
+    details.controls__box
+      summary.controls__summary График
+      div.controls__body
+        p.controls__row
+          strong Ось X: 
+          label
+            input(type="radio", name="ox", value="brand", checked)
+            |  Производитель 
+          label
+            input(type="radio", name="ox", value="country")
+            |  Страна 
+          label
+            input(type="radio", name="ox", value="year")
+            |  Год выпуска
+        p.controls__row
+          strong Ось Y: 
+          label
+            input(type="checkbox", name="oy", value="max", checked)
+            |  Максимальная цена 
+          label
+            input(type="checkbox", name="oy", value="min")
+            |  Минимальная цена 
+          label
+            input(type="checkbox", name="oy", value="count")
+            |  Количество телефонов
+        button.controls__btn(type="button") Построить
+
+    details.controls__box
+      summary.controls__summary Фильтр
+      form.controls__body
+        label.controls__label
+          | Модель: 
+          input.controls__input(type="text", name="model")
+        label.controls__label
+          | Страна: 
+          select.controls__input(name="country")
+            option(value="all") Все
+            option(value="Китай") Китай
+            option(value="США") США
+            option(value="Южная Корея") Южная Корея
+            option(value="Великобритания") Великобритания
+        label.controls__label
+          | Цена от: 
+          input.controls__input(type="number", name="priceFrom")
+          |  до: 
+          input.controls__input(type="number", name="priceTo")
+        button.controls__btn(type="button") Найти
+
+    details.controls__box
+      summary.controls__summary Сортировка
+      form.controls__body
+        label.controls__label
+          | Первый уровень: 
+          select.controls__input(name="sort1")
+            option(value="none") Нет
+            option(value="model") Модель
+            option(value="price") Цена, $
+            option(value="year") Год выпуска
+          input(type="checkbox", name="desc1")
+          |  По убыванию
+        button.controls__btn(type="button") Сортировать
+
+  div.table-wrap
+    table.phones-table
+      thead.phones-table__head
+        tr.phones-table__row
+          th.phones-table__th Модель
+          th.phones-table__th Производитель
+          th.phones-table__th Страна
+          th.phones-table__th Год выпуска
+          th.phones-table__th Цена, $
+          th.phones-table__th Процессор
+          th.phones-table__th RAM, ГБ
+      tbody.phones-table__body
+        each phone in phoneTable
+          tr.phones-table__row
+            td.phones-table__td= phone.model
+            td.phones-table__td= phone.brand
+            td.phones-table__td= phone.country
+            td.phones-table__td= phone.year
+            td.phones-table__td= phone.price
+            td.phones-table__td= phone.cpu
+            td.phones-table__td= phone.ram

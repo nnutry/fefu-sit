@@ -1,0 +1,26 @@
+extends template
+
+block nav
+  nav.menu
+    +createMenu(dictMenu, 'Главная')
+
+block content
+  div.gallery
+    each item in listGallery
+      if item.big
+        div.gallery__item.gallery__item_big
+          img.gallery__img(src=require("../images/" + item.img), alt=item.alt)
+      else if item.link
+        a.gallery__item(href=item.link)
+          img.gallery__img(src=require("../images/" + item.img), alt=item.alt)
+      else
+        div.gallery__item
+          img.gallery__img(src=require("../images/" + item.img), alt=item.alt)
+
+  div.circles
+    each item in listCircles
+      +createCircle(item)
+
+  article.articles
+    each item in listArticles
+      +createArticle(item)

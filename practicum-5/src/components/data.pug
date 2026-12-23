@@ -1,0 +1,80 @@
+block variables
+  - let title = 'Самые телефонные телефоны'
+
+  -
+    const dictMenu = {
+      'Главная': 'index.html',
+      'Nothing Phone (4a) Pro': 'phone.html',
+      'Таблица': 'table.html'
+    }
+
+  -
+    const listGallery = [
+      { img: 'wide-nothing.webp', alt: 'Nothing Phone (4a) Pro', link: 'phone.html' },
+      { img: 'wide-xiaomi.jpg', alt: 'Xiaomi 15T Pro', big: true },
+      { img: 'wide-reno15.jpg', alt: 'Oppo Reno 15' },
+      { img: 'wide-redmi.jpg', alt: 'Redmi 9A' },
+      { img: 'wide-oneplus.jpg', alt: 'OnePlus 15' }
+    ]
+
+  -
+    const listCircles = [
+      { img: 'logo-redmi.webp', title: 'Redmi 9A', text: 'Король бюджета' },
+      { img: 'logo-oneplus.avif', title: 'OnePlus 15', text: 'Быстрый флагман' },
+      { img: 'logo-xiaomi.webp', title: 'Xiaomi 15T', text: 'Почти флагман' },
+      { img: 'logo-oppo.png', title: 'Oppo Reno 15', text: 'Ставка на дизайн' }
+    ]
+
+  -
+    const listArticles = [
+      {
+        mod: 'a1',
+        title: 'Как выбрать смартфон',
+        text: 'Начните с бюджета и задач: для мессенджеров и навигации хватит простой модели, для игр понадобятся мощный процессор и быстрый экран. Обратите внимание на объём памяти, ёмкость аккумулятора и качество камер.',
+        img: 'ultrawide-nothing.webp',
+        alt: 'Nothing Phone (4a) Pro'
+      },
+      {
+        mod: 'a2',
+        title: 'Флагман или середнячок?',
+        textLeft: 'Флагманы радуют скоростью и камерами, но стоят дорого. Модели среднего класса дешевле и без запинок решают повседневные задачи.',
+        img: 'ultrawide-oneplus.png',
+        alt: 'OnePlus 15',
+        textRight: 'Сравните характеристики в нашей таблице: процессор, память, экран и батарею. Так проще выбрать то, что подходит именно вам.'
+      },
+      {
+        mod: 'a3',
+        title: 'Камера или батарея?',
+        text: 'Для съёмки важны датчик и стабилизация, а не количество мегапикселей. Если телефон нужен на весь день, смотрите на ёмкость аккумулятора и скорость зарядки.',
+        img: 'wide-reno15.jpg',
+        alt: 'Oppo Reno 15'
+      }
+    ]
+
+  -
+    const phoneDetail = {
+      name: 'Nothing Phone (4a) Pro',
+      img: 'wide-nothing.webp',
+      desc: 'Nothing Phone (4a) Pro — стильный смартфон с прозрачной задней панелью и фирменной подсветкой Glyph. Сбалансированное устройство для ценителей необычного дизайна и чистого интерфейса.',
+      specs: 'Кратко о характеристиках: процессор Snapdragon 7, экран 6,7" AMOLED 120 Гц, 8/256 ГБ памяти, основная камера 50 Мп, аккумулятор 5000 мА·ч.',
+      pros: ['Уникальный прозрачный корпус с подсветкой Glyph', 'Плавный AMOLED-экран и чистая система без рекламы'],
+      cons: ['Нет слота для карты памяти microSD', 'Отсутствует разъём 3,5 мм для наушников']
+    }
+
+  -
+    const phoneTable = [
+      { model: 'Find X2 Pro', brand: 'OPPO', country: 'Китай', year: 2020, price: 1349, cpu: 'Snapdragon 8', ram: 12 },
+      { model: 'Find X8 Pro', brand: 'OPPO', country: 'Китай', year: 2024, price: 1099, cpu: 'MediaTek Dimensity', ram: 16 },
+      { model: 'Galaxy A55 5G', brand: 'Samsung', country: 'Южная Корея', year: 2024, price: 479, cpu: 'Samsung Exynos', ram: 8 },
+      { model: 'Galaxy S24 Ultra', brand: 'Samsung', country: 'Южная Корея', year: 2024, price: 1299, cpu: 'Snapdragon 8', ram: 12 },
+      { model: 'Galaxy S25 Ultra', brand: 'Samsung', country: 'Южная Корея', year: 2025, price: 1299, cpu: 'Snapdragon 8', ram: 12 },
+      { model: 'iPhone 15 Pro', brand: 'Apple', country: 'США', year: 2023, price: 999, cpu: 'Apple A-series', ram: 8 },
+      { model: 'iPhone 16 Pro', brand: 'Apple', country: 'США', year: 2024, price: 999, cpu: 'Apple A-series', ram: 8 },
+      { model: 'iPhone 17 Pro Max', brand: 'Apple', country: 'США', year: 2025, price: 1199, cpu: 'Apple A-series', ram: 12 },
+      { model: 'Nothing Phone (4a) Pro', brand: 'Nothing', country: 'Великобритания', year: 2026, price: 500, cpu: 'Snapdragon 7', ram: 8 },
+      { model: 'OnePlus 15', brand: 'OnePlus', country: 'Китай', year: 2025, price: 999, cpu: 'Snapdragon 8', ram: 16 },
+      { model: 'Pixel 9 Pro', brand: 'Google', country: 'США', year: 2024, price: 999, cpu: 'Google Tensor', ram: 16 },
+      { model: 'Redmi 9A', brand: 'Xiaomi', country: 'Китай', year: 2020, price: 84, cpu: 'Helio G', ram: 2 },
+      { model: 'OPPO Reno 15', brand: 'OPPO', country: 'Китай', year: 2026, price: 599, cpu: 'Snapdragon 7', ram: 12 },
+      { model: 'Xiaomi 15T Pro', brand: 'Xiaomi', country: 'Китай', year: 2025, price: 935, cpu: 'Dimensity 9000', ram: 12 }
+    ]

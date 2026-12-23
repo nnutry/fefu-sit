@@ -1,0 +1,43 @@
+mixin createMenu(menu, active)
+  ul.menu__list
+    each value, key in menu
+      if active == key
+        li.menu__item.menu__item_active
+          a.menu__link(href=value)= key
+      else
+        li.menu__item
+          a.menu__link(href=value)= key
+
+mixin createCircle(item)
+  div.circles__item
+    img.circles__img(src=require("../images/" + item.img), alt=item.title)
+    h3.circles__title= item.title
+    p.circles__text= item.text
+    a.circles__btn(href="phone.html") Подробнее &raquo;
+
+mixin createArticle(item)
+  if item.mod == 'a2'
+    section.articles__item.articles__item_a2
+      h3.articles__title= item.title
+      p.articles__text= item.textLeft
+      img.articles__img(src=require("../images/" + item.img), alt=item.alt)
+      div.articles__side
+        p.articles__text= item.textRight
+        div.articles__more
+          a.articles__link(href="table.html") Подробнее &raquo;
+  else if item.mod == 'a1'
+    section.articles__item.articles__item_a1
+      div.articles__side
+        h3.articles__title.articles__title_right= item.title
+        p.articles__text= item.text
+        div.articles__more.articles__more_right
+          a.articles__link(href="phone.html") Подробнее &raquo;
+      img.articles__img(src=require("../images/" + item.img), alt=item.alt)
+  else
+    section.articles__item.articles__item_a3
+      img.articles__img(src=require("../images/" + item.img), alt=item.alt)
+      div.articles__side
+        h3.articles__title= item.title
+        p.articles__text= item.text
+        div.articles__more
+          a.articles__link(href="phone.html") Подробнее &raquo;
