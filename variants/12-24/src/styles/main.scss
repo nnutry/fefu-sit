@@ -1,9 +1,13 @@
 @use "sass:math";
 
-
-
-@for $i from 1 to 1 {
+@for $i from 1 to 6  {
   .block-#{$i} {
     background-color: rgb(math.random(255), math.random(255), math.random(255));
+    margin: 10px;
+    padding: 2px;
   }
+}
+
+body {
+  width: 95%;
 }
