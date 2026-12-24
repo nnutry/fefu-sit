@@ -1,0 +1,5 @@
+- const widths = [100, 75, 50, 25, 12.5]
+
+each width, index in widths
+    div(class=`block-${index + 1}` style=`width: ${width}%`)
+        p= `Блок ${index + 1}`

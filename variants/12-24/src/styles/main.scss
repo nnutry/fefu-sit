@@ -1,0 +1,9 @@
+@use "sass:math";
+
+
+
+@for $i from 1 to 1 {
+  .block-#{$i} {
+    background-color: rgb(math.random(255), math.random(255), math.random(255));
+  }
+}
