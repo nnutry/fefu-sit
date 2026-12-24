@@ -15,14 +15,3 @@ block content
       div.detail__info
         p.detail__text= phoneDetail.desc
         p.detail__text= phoneDetail.specs
-    div.detail__lists
-      div.detail__col
-        h3.detail__subtitle Плюсы:
-        ul.detail__list
-          each pro in phoneDetail.pros
-            li.detail__item= pro
-      div.detail__col
-        h3.detail__subtitle Минусы:
-        ul.detail__list
-          each con in phoneDetail.cons
-            li.detail__item= con

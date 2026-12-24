@@ -15,29 +15,20 @@ mixin createCircle(item)
     p.circles__text= item.text
     a.circles__btn(href="phone.html") Подробнее &raquo;
 
-mixin createArticle(item)
-  if item.mod == 'a2'
-    section.articles__item.articles__item_a2
-      h3.articles__title= item.title
-      p.articles__text= item.textLeft
-      img.articles__img(src=require("../images/" + item.img), alt=item.alt)
-      div.articles__side
-        p.articles__text= item.textRight
-        div.articles__more
-          a.articles__link(href="table.html") Подробнее &raquo;
-  else if item.mod == 'a1'
-    section.articles__item.articles__item_a1
-      div.articles__side
-        h3.articles__title.articles__title_right= item.title
-        p.articles__text= item.text
-        div.articles__more.articles__more_right
-          a.articles__link(href="phone.html") Подробнее &raquo;
-      img.articles__img(src=require("../images/" + item.img), alt=item.alt)
-  else
-    section.articles__item.articles__item_a3
-      img.articles__img(src=require("../images/" + item.img), alt=item.alt)
-      div.articles__side
-        h3.articles__title= item.title
-        p.articles__text= item.text
-        div.articles__more
-          a.articles__link(href="phone.html") Подробнее &raquo;
+mixin createTable() 
+   div.table-wrap
+    table.phones-table
+      thead.phones-table__head
+        tr.phones-table__row
+          th.phones-table__th Модель
+          th.phones-table__th Производитель
+          th.phones-table__th Страна
+          th.phones-table__th Год выпуска
+          th.phones-table__th Цена, $
+          th.phones-table__th Процессор
+          th.phones-table__th RAM, ГБ
+      tbody.phones-table__body
+        each phone in phoneTable
+          tr.phones-table__row
+            each info in phone
+              td.phones-table__td= info

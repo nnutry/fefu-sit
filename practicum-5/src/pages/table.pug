@@ -71,24 +71,4 @@ block content
           |  По убыванию
         button.controls__btn(type="button") Сортировать
 
-  div.table-wrap
-    table.phones-table
-      thead.phones-table__head
-        tr.phones-table__row
-          th.phones-table__th Модель
-          th.phones-table__th Производитель
-          th.phones-table__th Страна
-          th.phones-table__th Год выпуска
-          th.phones-table__th Цена, $
-          th.phones-table__th Процессор
-          th.phones-table__th RAM, ГБ
-      tbody.phones-table__body
-        each phone in phoneTable
-          tr.phones-table__row
-            td.phones-table__td= phone.model
-            td.phones-table__td= phone.brand
-            td.phones-table__td= phone.country
-            td.phones-table__td= phone.year
-            td.phones-table__td= phone.price
-            td.phones-table__td= phone.cpu
-            td.phones-table__td= phone.ram
+  +createTable()
